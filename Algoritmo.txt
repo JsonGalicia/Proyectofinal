@@ -1,0 +1,44 @@
+Algoritmo 
+
+
+Inicio
+
+Definir el precio base del seguro.
+
+Solicitar la edad del asegurado.
+
+Verificar si la edad es menor de 18.
+
+Si es menor → Mostrar mensaje “No se puede asegurar a menores de edad” y terminar.
+
+Si es mayor o igual → Continuar.
+
+Calcular recargo según la edad del asegurado:
+
+Si edad está entre 18 y 24 → recargo = 10% del precio base.
+
+Si edad está entre 25 y 49 → recargo = 20% del precio base.
+
+Si edad es 50 o más → recargo = 30% del precio base.
+
+Preguntar si está casado (Sí/No).
+
+Si está casado:
+
+Solicitar edad del cónyuge.
+
+Calcular recargo del cónyuge usando los mismos rangos de edad.
+
+Sumar recargo al total.
+
+Preguntar cuántos hijos tiene.
+
+Calcular recargo por hijos:
+
+recargo_hijos = número de hijos × 20% del precio base.
+
+Sumar todos los recargos al precio base.
+
+Mostrar el precio final del seguro.
+
+Fin

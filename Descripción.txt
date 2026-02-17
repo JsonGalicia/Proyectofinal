@@ -1,0 +1,29 @@
+Análisis del problema
+
+El problema consiste en crear un cotizador automático para una empresa de seguros llamada TK-U, ya que actualmente las cotizaciones se realizan manualmente y eso provoca pérdida de tiempo y clientes.
+
+El programa debe calcular el precio final de un seguro tomando como base un precio inicial y agregando recargos dependiendo de ciertas condiciones del cliente.
+
+Los casos que se consideran para cambiar el valor de la cotización son:
+
+Edad del asegurado
+
+Solo se aceptan personas mayores de 18 años.
+
+Dependiendo de su edad se aplica un porcentaje adicional sobre el precio base:
+
+18 a 24 años → 10%
+
+25 a 49 años → 20%
+
+50 años o más → 30%
+
+Estado civil (cónyuge)
+
+Si la persona está casada, también se calcula un recargo adicional basado en la edad del esposo o esposa usando los mismos rangos de edad.
+
+Cantidad de hijos
+
+Por cada hijo se agrega un recargo del 20% del precio base, sin importar la edad del hijo.
+
+El objetivo final es obtener el precio total del seguro sumando todos los recargos al precio base.
